@@ -1,19 +1,19 @@
 {
   "name": "Stock Ring",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "builds": [
     {
       "chipFamily": "ESP32-C6",
       "ota": {
-        "path": "stock-ring-esp32-c6-1.0.4.bin",
-        "md5": "588ebde7045cdaca1e04e3759051b6bc"
+        "path": "stock-ring-esp32-c6-1.0.5.bin",
+        "md5": "ee95d3e735bff81e073601cabcda261e"
       }
     },
     {
       "chipFamily": "ESP32-C3",
       "ota": {
-        "path": "stock-ring-esp32-c3-1.0.4.bin",
-        "md5": "330459a4d264e5dfdc97ee67a72c7753"
+        "path": "stock-ring-esp32-c3-1.0.5.bin",
+        "md5": "6a6b34f28542e31b388374a5ded5b534"
       }
     }
   ]
