@@ -1,19 +1,19 @@
 {
   "name": "Octet",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "path": "octet-esp32-1.0.11.bin",
-        "md5": "8e191f73f7118523134147d2c5508d3f"
+        "path": "octet-esp32-1.0.12.bin",
+        "md5": "0cc80fc5e5528d676b1d807bab5278e2"
       }
     },
     {
       "chipFamily": "ESP32-C3",
       "ota": {
-        "path": "octet-esp32-c3-1.0.11.bin",
-        "md5": "ad9fed11df66a24e6e57097954f0d266"
+        "path": "octet-esp32-c3-1.0.12.bin",
+        "md5": "0ecc7a1afc533e2831771718871d1cfa"
       }
     }
   ]
